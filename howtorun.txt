@@ -1,0 +1,12 @@
+# 1 Terminal :-
+
+python scripts/serve_local_chat.py \
+  --index_dir faiss_db_fixed \
+  --model_name mistral \
+  --embed_model all-mpnet-base-v2 \
+  --threshold 0.45 \
+  --ollama-timeout 300
+
+# 2 Terminal :-
+
+ollama run mistral "warmup"
